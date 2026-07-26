@@ -1,0 +1,31 @@
+{
+  "name": "klor-ai",
+  "version": "1.0.0",
+  "description": "Klor AI — Интеллектуальный ИИ-помощник нового поколения",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "dev": "node --loader dotenv/config api/dev.js",
+    "build": "echo 'Build complete'",
+    "start": "echo 'Production ready'"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3"
+  },
+  "devDependencies": {
+    "dotenv": "^16.3.1"
+  },
+  "keywords": [
+    "ai",
+    "chatbot",
+    "gemini",
+    "neuropc",
+    "after-games",
+    "klor"
+  ],
+  "author": "After Games",
+  "license": "PROPRIETARY"
+}
